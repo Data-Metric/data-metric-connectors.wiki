@@ -1,21 +1,33 @@
-Sample Code - 
-from data_metric_connector.connectors.mongo.connect import ConnectMongo
-from data_metric_connector.connectors.mongo.connect import ConnectMySql
-from data_metric_connector.connectors.mongo.operations import Mongo
-from data_metric_connector.connectors.mysql.operations import MySql
-from data_metric_connector.logger.logger import get_logger
+`Sample Code - `
 
-username = "****"
-db = "****"
-password = "****"
-port = ****
-hostname = "****"
+`from data_metric_connector.connectors.mongo.connect import ConnectMongo`
 
-ConnectMongo(get_logger()).test_connection()
+`from data_metric_connector.connectors.mongo.connect import ConnectMySql`
 
-Mongo(get_logger()).get_meta(username, password, hostname, port, db)
+`from data_metric_connector.connectors.mongo.operations import Mongo`
+
+`from data_metric_connector.connectors.mysql.operations import MySql`
+
+`from data_metric_connector.logger.logger import get_logger`
 
 
-ConnectMySql(get_logger()).test_connection()
+`username = "****"`
 
-MySql(get_logger()).get_meta(username, password, hostname, port, db)
+`db = "****"`
+
+`password = "****"`
+
+`port = ****`
+
+`hostname = "****"`
+
+
+`ConnectMongo(get_logger()).test_connection()`
+
+
+`Mongo(get_logger()).get_meta(username, password, hostname, port, db)`
+
+
+`ConnectMySql(get_logger()).test_connection()`
+
+`MySql(get_logger()).get_meta(username, password, hostname, port, db)`
